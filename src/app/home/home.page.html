@@ -12,9 +12,26 @@
       <ion-title size="large">Blank</ion-title>
     </ion-toolbar>
   </ion-header>
-
+  
   <div id="container">
+    
     <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <div>
+          <ion-text>  ingresa Nombre</ion-text>
+   
+    <ion-input placeholder="userName" [(ngModel)]="username", (keyup)="setUsuarioName($event)"></ion-input>
+ </div>
+<div>
+   <ion-text>ingresa fecha de nacimiento</ion-text>
+<ion-input
+[(ngModel)]="userBirthdate" (keyup)="setUsuarioBirthDate($event)" placeholder="birthDate ">
+</ion-input>
+</div>
+
+    <ion-button [routerLink]="['/dias'] ">Calcular dias vividos en pagina nueva a partir de edad DD/MM/YY</ion-button>
+    <p>
+      Start with Ionic {{usuario.getName()}}
+      <a 
+      target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
   </div>
 </ion-content>

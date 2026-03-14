@@ -1,0 +1,20 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>dias</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">dias</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-text>Estimado {{usuario.getName()}} de fecha de nacimiento {{usuario.getUserBirthDate()}} has vivivdo {{usuario.getResultado()}} dias</ion-text>
+<div>
+  <ion-button [routerLink]="['/home'] ">Volver a home</ion-button>
+
+</div>
+
+</ion-content>
+
